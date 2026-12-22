@@ -70,5 +70,6 @@ Verified badges on Credly:
 While I connect Angular and React frontends to Django and Supabase backends, my leopard gecko keeps an eye on my clean Git history right from her terrarium.
 
 <p align="center">
-<img src="./gecko-retro-pc-window.jpeg" alt="Pixel-Art-Leopardgecko am Retro-PC im Retro-Fensterrahmen" width="600"/>
+<img src="./gecko-retro-pc-window.jpeg" alt="Pixel-Art-Leopardgecko am Retro-PC im Retro-Fensterrahmen" width="600"/> <br/>
+<em>*AI-generated illustration</em>
 </p>
